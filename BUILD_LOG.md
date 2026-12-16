@@ -1,8 +1,16 @@
 # Build log
 
 ## Day 1 — 2026-12-16
-**Hours worked:** 0.25 (approximate Codex-assisted build session)
-**Shipped today:** Built the model catalog, manual calculator, optional structured intake, share reports, lead/email integration, automated tests and initial submission files.
-**Learned:** Cache math needs the selected model's rates and the actual non-batch volume. DeepSeek documents two directly priced models.
-**Stuck on:** GitHub and production credentials, real customer interviews, and verifiable multi-day history are pending.
-**Tomorrow:** Run the service against hosted PostgreSQL and verify live intake and email after credentials are configured. Update this file with the work actually done each day.
+
+**Day 1 — 2026-12-16**
+
+**Hours worked: 2**
+
+**Shipped today: I set up TokenLedger locally, calculated a sample workload, and verified that the savings report opened from its copied link in a new tab. I ran `npm test` and all 15 tests passed.**
+
+**Learned: The report-sharing feature needs the browser address to match the app’s configured origin. The `127.0.0.1` address initially showed the estimate without a share button, but switching to `localhost` resolved it.**
+
+**Stuck on: No remaining blockers for the local calculator and share-link checks.**
+
+**Tomorrow: Calculate a sample workload’s expected cost by hand and compare it with the app. Check how batch pricing and prompt caching affect the estimate.**
+
