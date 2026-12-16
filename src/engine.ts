@@ -55,10 +55,12 @@ function assess(workload: Workload) {
       return plan.traffic.reduce((sum,{model,portion})=>sum+trafficCost(model,workload,portion,cache,batch),0);
     }
     const base = total(false,false);
-    const beforeBatch = total(true,false);
-    const afterBatch = total(true,true);
+    const cacheOnly = total(true,false);
+    const blended = total(true,true);
+    const useBatch = blended <= cacheOnly;
+    const afterBatch = useBatch ? blended : cacheOnly;
     // Moving traffic to batch can displace cache savings. Attribute cache on final live traffic.
-    const batchOnly = total(false,true);
+    const batchOnly = useBatch ? total(false,true) : base;
     const change = Math.max(0,currentCost-base);
     return {...plan, cost:afterBatch, savings:[
       plan.kind === 'switch' ? change : 0,
@@ -66,7 +68,7 @@ function assess(workload: Workload) {
       Math.max(0,batchOnly-afterBatch),
       Math.max(0,base-batchOnly),
       afterBatch*.2
-    ], cacheOnly:beforeBatch};
+    ]};
   });
   // A low probability of easy traffic is a sensitivity case even when a full switch wins.
   const selected = plans.reduce((best, next)=> next.cost < best.cost ? next : best);

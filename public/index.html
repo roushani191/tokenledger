@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Estimate what your LLM workloads cost and see where to save across models, prompt caching, and batch processing.">
+  <meta name="theme-color" content="#f6f7f2">
+  <title>TokenLedger | LLM Cost Optimizer</title>
+  <!--REPORT_META-->
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="frame top-inner">
+      <a class="brand" href="/"><span aria-hidden="true" class="brand-mark">▥</span>TokenLedger</a>
+      <nav aria-label="Main navigation"><a href="/#calculator">Calculator</a><a href="/#method">Methodology</a></nav>
+    </div>
+  </header>
+  <main class="frame" id="main">
+    <section class="hero" id="hero">
+      <div>
+        <p class="eyebrow">LLM COST CALCULATOR</p>
+        <h1>Find the savings<br>in your LLM bill.</h1>
+        <p class="intro">Compare models, caching, and batch pricing in one report. See what you could save at your current usage.</p>
+        <a class="button primary" href="#calculator">Calculate my savings <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="sample" aria-label="Example estimate">
+        <div class="sample-head"><span>MONTHLY SPEND</span><span>Example</span></div>
+        <strong>$4,800 <span aria-hidden="true">→</span> $1,920</strong>
+        <div class="sample-bars" aria-hidden="true"><i></i><i></i></div>
+        <div class="sample-foot"><span>Estimated monthly savings</span><b>$2,880</b></div>
+      </div>
+    </section>
+    <section id="calculator" aria-labelledby="calc-title">
+      <div class="section-title"><div><h2 id="calc-title">Your workload</h2><p>Break down your usage by model and task.</p></div><button id="example" type="button" class="quiet">Load example</button></div>
+      <details class="intake panel">
+        <summary>Describe your workload with AI</summary>
+        <form id="intake">
+          <label for="description">Workload description</label>
+          <textarea id="description" maxlength="2400" minlength="8" placeholder="We run customer support on GPT-6.3 Astra, about 40,000 chats per month with 3,000 input tokens and 300 output tokens." required></textarea>
+          <div class="row"><button type="submit">Extract workloads</button><span>Review estimates before calculating. Keep secrets out of the description.</span></div>
+        </form>
+      </details>
+      <p id="intake-status" role="status" class="notice" hidden></p>
+      <form id="workloads">
+        <div id="lines"></div>
+        <div class="form-actions"><button class="quiet" id="add" type="button">+ Add workload</button><button class="primary" type="submit">Calculate savings <span aria-hidden="true">→</span></button></div>
+      </form>
+      <p id="workload-status" role="status" class="notice" hidden></p>
+    </section>
+    <section id="results" aria-labelledby="report-title" hidden></section>
+    <section class="method" id="method">
+      <h2>How the estimate works</h2>
+      <details><summary>How accurate is this?</summary><p>We estimate token costs from published text API prices, assuming stable monthly traffic. Taxes, regional premiums, tools, and negotiated rates are outside this estimate. Include billed reasoning tokens in your output average.</p></details>
+      <details><summary>How do the levers interact?</summary><p>We compare keeping, switching, and routing models. We choose which requests can batch, then calculate caching only on the remaining live traffic. The example assumes an 80% cache hit rate for eligible live requests. Commitment is a separate hypothetical 20% discount on the resulting bill.</p></details>
+      <details><summary>Is my data stored?</summary><p>The editor saves your workloads in this browser. Calculating produces a public-link snapshot of models, volumes, and savings. Email and optional company details are stored separately when you submit the email form. The optional AI intake sends your description to OpenAI.</p></details>
+      <details><summary>Will a cheaper model meet my quality needs?</summary><p>The tiers screen for task fit. Test candidates on representative inputs and measure errors, rework, and latency before switching traffic.</p></details>
+      <details><summary>Do I need an account?</summary><p>You can calculate and share a report without signing in. Email is optional and appears after the estimate.</p></details>
+    </section>
+  </main>
+  <footer class="frame footer"><a class="brand" href="/">TokenLedger</a><span>Estimates in USD</span></footer>
+</body>
+</html>
