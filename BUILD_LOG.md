@@ -2,15 +2,22 @@
 
 ## Day 1 — 2026-12-16
 
-**Day 1 — 2026-12-16**
+Day 1 — 2026-12-16
 
-**Hours worked: 2**
+Hours worked: 2
 
-**Shipped today: I set up TokenLedger locally, calculated a sample workload, and verified that the savings report opened from its copied link in a new tab. I ran `npm test` and all 15 tests passed.**
+Shipped today: I set up TokenLedger locally, calculated a sample workload, and verified that the savings report opened from its copied link in a new tab. I ran `npm test` and all 15 tests passed.
 
-**Learned: The report-sharing feature needs the browser address to match the app’s configured origin. The `127.0.0.1` address initially showed the estimate without a share button, but switching to `localhost` resolved it.**
+Learned: The report-sharing feature needs the browser address to match the app’s configured origin. The `127.0.0.1` address initially showed the estimate without a share button, but switching to `localhost` resolved it.
 
-**Stuck on: No remaining blockers for the local calculator and share-link checks.**
+Stuck on: No remaining blockers for the local calculator and share-link checks.
 
-**Tomorrow: Calculate a sample workload’s expected cost by hand and compare it with the app. Check how batch pricing and prompt caching affect the estimate.**
+Tomorrow: Calculate a sample workload’s expected cost by hand and compare it with the app. Check how batch pricing and prompt caching affect the estimate.
+
+## Day 2 — 2026-12-17
+Hours worked: 1
+Shipped today: I tested a single GPT-6 Luna workload. TokenLedger showed $55.00 in current monthly spend, $9.65 in prompt caching savings, $11.00 in batch savings, and $34.35 in optimized monthly spend. [Add your npm test result.]
+Learned: Batch pricing applies to the 40% of requests that can wait. The caching estimate uses the remaining live requests, so the two discounts apply to separate traffic.
+Stuck on: No blockers in today's calculator check.
+Tomorrow: Test the plain-English AI intake, verify that inferred fields are editable, and check the manual fallback.
 
