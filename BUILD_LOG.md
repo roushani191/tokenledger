@@ -21,3 +21,10 @@ Learned: Batch pricing applies to the 40% of requests that can wait. The caching
 Stuck on: No blockers in today's calculator check.
 Tomorrow: Test the plain-English AI intake, verify that inferred fields are editable, and check the manual fallback.
 
+## Day 3 — 2026-12-18
+Hours worked: 2
+Shipped today: I tested the plain-English AI intake with a sample workload. I reviewed the extracted fields, edited an estimated value, and calculated the savings report.
+Learned: The intake uses details from the description and estimates missing values. Reviewing those estimates matters because they affect the final cost calculation.
+Stuck on: AI intake initially showed an unavailable message because the OpenAI API key was missing from my PowerShell session. I configured the key and continued testing.
+Tomorrow: Conduct three customer interviews and document their feedback in `CUSTOMER_CONVERSATIONS.md`.
+
