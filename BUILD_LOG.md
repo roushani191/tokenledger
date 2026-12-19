@@ -28,3 +28,10 @@ Learned: The intake uses details from the description and estimates missing valu
 Stuck on: AI intake initially showed an unavailable message because the OpenAI API key was missing from my PowerShell session. I configured the key and continued testing.
 Tomorrow: Conduct three customer interviews and document their feedback in `CUSTOMER_CONVERSATIONS.md`.
 
+## Day 4 — 2026-12-19
+**Hours worked:** 3
+**Shipped today:** I pushed TokenLedger to GitHub, deployed it on Render, and confirmed that the live calculator displayed a savings estimate.
+**Learned:** The calculator can display an estimate even when the deployed server cannot save a shareable report.
+**Stuck on:** Report sharing is unavailable on the live app. I still need to check the production configuration and retest the public link.
+**Tomorrow:** Troubleshoot report sharing, verify a public report link, and conduct three customer interviews.
+
