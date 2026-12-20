@@ -35,3 +35,9 @@ Tomorrow: Conduct three customer interviews and document their feedback in `CUST
 **Stuck on:** Report sharing is unavailable on the live app. I still need to check the production configuration and retest the public link.
 **Tomorrow:** Troubleshoot report sharing, verify a public report link, and conduct three customer interviews.
 
+## Day 5 — 2026-12-20
+**Hours worked:** 4
+**Shipped today:** I verified report sharing on the live Render deployment. I generated a savings report, copied its public link, and opened it successfully in an incognito window. I also updated `CUSTOMER_CONVERSATIONS.md` with student feedback and three proposed improvements: clearer input-token guidance, a batch eligibility example, and a quality check before switching models.
+**Learned:** A report link can be tested in a separate browser session to confirm it works for another visitor. The student feedback also showed where clearer guidance could help users interpret the estimate.
+**Stuck on:** Mobile Lighthouse and live report email still need to be verified.
+**Tomorrow:** Run mobile Lighthouse, check report email, finish `RETRO.md`, and verify the repository and live app links before submission.
