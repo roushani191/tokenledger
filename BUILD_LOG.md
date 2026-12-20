@@ -41,3 +41,10 @@ Tomorrow: Conduct three customer interviews and document their feedback in `CUST
 **Learned:** A report link can be tested in a separate browser session to confirm it works for another visitor. The student feedback also showed where clearer guidance could help users interpret the estimate.
 **Stuck on:** Mobile Lighthouse and live report email still need to be verified.
 **Tomorrow:** Run mobile Lighthouse, check report email, finish `RETRO.md`, and verify the repository and live app links before submission.
+
+## Day 6 — 2026-12-21
+**Hours worked:** 2
+**Shipped today:** I ran mobile Lighthouse on the live TokenLedger homepage. It scored 100 in Performance, 100 in Accessibility, 96 in Best Practices, and 100 in SEO. I configured Resend on Render and verified that a report email arrived at my test address and opened the same savings report.
+**Learned:** Report sharing and report email are separate flows. I checked the report URL and email delivery independently.
+**Stuck on:** The Resend test sender supports delivery to my account address. Sending to other users requires a verified sending domain.
+**Tomorrow:** Keep the live app available for review and check for submission confirmation.
